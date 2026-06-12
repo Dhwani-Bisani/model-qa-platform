@@ -1,0 +1,135 @@
+<svg width="100%" viewBox="0 0 680 480" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </marker>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #1a1a1a; }
+    .th { font-size: 13px; font-weight: 600; }
+    .ts { font-size: 11px; font-weight: 400; fill: #555; }
+    .label { font-size: 11px; font-weight: 500; fill: #888; }
+    .wk { font-size: 13px; font-weight: 600; }
+    .mile { font-size: 12px; font-weight: 600; }
+    .milesub { font-size: 11px; fill: #666; }
+  </style>
+</defs>
+
+<!-- Background -->
+<rect width="680" height="480" fill="#ffffff"/>
+
+<!-- Title -->
+<text x="340" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111">model-qa-platform — 6 Week Plan</text>
+
+<!-- Week header boxes -->
+<!-- W1 teal -->
+<rect x="40" y="44" width="94" height="30" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+<text class="wk" x="87" y="63" text-anchor="middle" fill="#085041">Week 1</text>
+<!-- W2 teal -->
+<rect x="142" y="44" width="94" height="30" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+<text class="wk" x="189" y="63" text-anchor="middle" fill="#085041">Week 2</text>
+<!-- W3 purple -->
+<rect x="244" y="44" width="94" height="30" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/>
+<text class="wk" x="291" y="63" text-anchor="middle" fill="#26215C">Week 3</text>
+<!-- W4 purple -->
+<rect x="346" y="44" width="94" height="30" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/>
+<text class="wk" x="393" y="63" text-anchor="middle" fill="#26215C">Week 4</text>
+<!-- W5 coral -->
+<rect x="448" y="44" width="94" height="30" rx="6" fill="#FAECE7" stroke="#993C1D" stroke-width="0.8"/>
+<text class="wk" x="495" y="63" text-anchor="middle" fill="#4A1B0C">Week 5</text>
+<!-- W6 coral -->
+<rect x="550" y="44" width="94" height="30" rx="6" fill="#FAECE7" stroke="#993C1D" stroke-width="0.8"/>
+<text class="wk" x="597" y="63" text-anchor="middle" fill="#4A1B0C">Week 6</text>
+
+<!-- Section label: Backend -->
+<text class="label" x="22" y="120" text-anchor="middle" transform="rotate(-90,22,120)">Backend</text>
+
+<!-- Row 1: Parsers (W1+W2) -->
+<rect x="40" y="84" width="196" height="48" rx="6" fill="#f5f5f5" stroke="#ccc" stroke-width="0.5"/>
+<text class="th" x="87" y="103" text-anchor="middle">rhino_parser.py</text>
+<text class="ts" x="87" y="119" text-anchor="middle">parse + validate</text>
+<text class="th" x="189" y="103" text-anchor="middle">ifc_parser.py</text>
+<text class="ts" x="189" y="119" text-anchor="middle">storey lookup</text>
+
+<!-- Row 2: Matcher (W3+W4) -->
+<rect x="244" y="84" width="196" height="48" rx="6" fill="#f5f5f5" stroke="#ccc" stroke-width="0.5"/>
+<text class="th" x="291" y="103" text-anchor="middle">entity_matcher.py</text>
+<text class="ts" x="291" y="119" text-anchor="middle">name fuzzy match</text>
+<text class="th" x="393" y="103" text-anchor="middle">rules engine</text>
+<text class="ts" x="393" y="119" text-anchor="middle">area tolerance etc</text>
+
+<!-- Row 3: API (W5+W6) -->
+<rect x="448" y="84" width="196" height="48" rx="6" fill="#f5f5f5" stroke="#ccc" stroke-width="0.5"/>
+<text class="th" x="495" y="103" text-anchor="middle">FastAPI routes</text>
+<text class="ts" x="495" y="119" text-anchor="middle">/upload, /validate</text>
+<text class="th" x="597" y="103" text-anchor="middle">file ingestion</text>
+<text class="ts" x="597" y="119" text-anchor="middle">IFC + CSV + JSON</text>
+
+<!-- Divider -->
+<line x1="30" y1="144" x2="650" y2="144" stroke="#ddd" stroke-width="0.8" stroke-dasharray="4 4"/>
+
+<!-- Section label: Tests -->
+<text class="label" x="22" y="183" text-anchor="middle" transform="rotate(-90,22,183)">Tests</text>
+
+<!-- Row 4: Tests -->
+<rect x="40" y="152" width="296" height="44" rx="6" fill="#f5f5f5" stroke="#ccc" stroke-width="0.5"/>
+<text class="th" x="188" y="170" text-anchor="middle">parser unit tests</text>
+<text class="ts" x="188" y="186" text-anchor="middle">pytest, sample fixtures</text>
+
+<rect x="346" y="152" width="196" height="44" rx="6" fill="#f5f5f5" stroke="#ccc" stroke-width="0.5"/>
+<text class="th" x="444" y="170" text-anchor="middle">matcher + rule tests</text>
+<text class="ts" x="444" y="186" text-anchor="middle">edge cases, mismatches</text>
+
+<rect x="550" y="152" width="94" height="44" rx="6" fill="#f5f5f5" stroke="#ccc" stroke-width="0.5"/>
+<text class="th" x="597" y="170" text-anchor="middle">API tests</text>
+<text class="ts" x="597" y="186" text-anchor="middle">end-to-end flow</text>
+
+<!-- Divider -->
+<line x1="30" y1="208" x2="650" y2="208" stroke="#ddd" stroke-width="0.8" stroke-dasharray="4 4"/>
+
+<!-- Section label: Frontend -->
+<text class="label" x="22" y="268" text-anchor="middle" transform="rotate(-90,22,268)">Frontend</text>
+
+<!-- Row 5: Frontend (W3-W6) -->
+<rect x="244" y="216" width="196" height="88" rx="6" fill="#f5f5f5" stroke="#ccc" stroke-width="0.5"/>
+<text class="th" x="342" y="240" text-anchor="middle">upload UI</text>
+<text class="ts" x="342" y="256" text-anchor="middle">drag-drop 3 sources</text>
+<text class="th" x="342" y="278" text-anchor="middle">results table</text>
+<text class="ts" x="342" y="294" text-anchor="middle">pass / fail / warning rows</text>
+
+<rect x="448" y="216" width="196" height="88" rx="6" fill="#f5f5f5" stroke="#ccc" stroke-width="0.5"/>
+<text class="th" x="546" y="240" text-anchor="middle">discrepancy detail</text>
+<text class="ts" x="546" y="256" text-anchor="middle">side-by-side diffs</text>
+<text class="th" x="546" y="278" text-anchor="middle">export</text>
+<text class="ts" x="546" y="294" text-anchor="middle">CSV / XLSX report</text>
+
+<!-- Divider -->
+<line x1="30" y1="316" x2="650" y2="316" stroke="#ddd" stroke-width="0.8" stroke-dasharray="4 4"/>
+
+<!-- Section label: Milestones -->
+<text class="label" x="22" y="358" text-anchor="middle" transform="rotate(-90,22,358)">Milestone</text>
+
+<!-- Milestones -->
+<rect x="40" y="324" width="196" height="48" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+<text class="mile" x="138" y="343" text-anchor="middle" fill="#085041">All 3 parsers done</text>
+<text class="milesub" x="138" y="360" text-anchor="middle">data loads cleanly end-to-end</text>
+
+<rect x="244" y="324" width="196" height="48" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/>
+<text class="mile" x="342" y="343" text-anchor="middle" fill="#26215C">Matching works</text>
+<text class="milesub" x="342" y="360" text-anchor="middle">QA logic runs on sample data</text>
+
+<rect x="448" y="324" width="196" height="48" rx="6" fill="#FAECE7" stroke="#993C1D" stroke-width="0.8"/>
+<text class="mile" x="546" y="343" text-anchor="middle" fill="#4A1B0C">MVP demo-ready</text>
+<text class="milesub" x="546" y="360" text-anchor="middle">upload → results in browser</text>
+
+<!-- Legend -->
+<rect x="40" y="392" width="12" height="12" rx="2" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.8"/>
+<text class="ts" x="58" y="402">Wk 1–2: Parsers</text>
+<rect x="160" y="392" width="12" height="12" rx="2" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.8"/>
+<text class="ts" x="178" y="402">Wk 3–4: Matching</text>
+<rect x="290" y="392" width="12" height="12" rx="2" fill="#FAECE7" stroke="#993C1D" stroke-width="0.8"/>
+<text class="ts" x="308" y="402">Wk 5–6: API + UI</text>
+
+<!-- You are here -->
+<rect x="40" y="416" width="110" height="22" rx="4" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.8"/>
+<text x="95" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#412402">← you are here</text>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "objects": [
+    {
+      "id": "rh-001",
+      "name": "Living Room",
+      "type": "space",
+      "level": "Ground Floor",
+      "area_m2": 28.5
+    },
+    {
+      "id": "rh-002",
+      "name": "Entry Hall",
+      "type": "space",
+      "level": "Ground Floor",
+      "area_m2": 9.2
+    },
+    {
+      "id": "rh-003",
+      "name": "Kitchen",
+      "type": "space",
+      "level": "Ground Floor",
+      "area_m2": 14.0
+    }
+  ]
+}

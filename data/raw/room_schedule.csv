@@ -1,0 +1,5 @@
+room_id,room_name,level,target_area_m2,department,notes
+R-001,Living Room,Ground Floor,30.0,Residential,Client brief area
+R-002,Entry Hall,Ground Floor,8.0,Residential,Reduced from original brief
+R-003,Kitchen,Ground Floor,15.0,Residential,Open plan preferred
+R-004,Utility Room,Ground Floor,6.0,Residential,Added late by client
