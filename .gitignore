@@ -21,3 +21,5 @@ data/processed/*.json
 # Env
 .env
 
+# intro file
+docs/intro.md
