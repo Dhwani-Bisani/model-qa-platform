@@ -31,7 +31,3 @@ if __name__ == "__main__":
     ifc_rooms =[ifc_to_canonical(room) for room in parse_ifc(BASE_DIR / "data" / "raw" / "Building-Architecture.ifc")]
     for room in match_rooms(spreadsheet_rooms, rhino_rooms, ifc_rooms):
         print(room)
-
-
-    
-

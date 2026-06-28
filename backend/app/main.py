@@ -1,4 +1,5 @@
 from fastapi import FastAPI, UploadFile, File
+from fastapi.middleware.cors import CORSMiddleware
 import tempfile
 import os
 from app.parsers.spreadsheet_parser import parse_spreadsheet, to_canonical as spreadsheet_to_canonical
@@ -8,6 +9,12 @@ from app.matching.entity_matcher import match_rooms
 from app.rules.rules_engine import run_all_rules
 
 app = FastAPI(title="Model QA Platform")
+app.add_middleware(
+      CORSMiddleware,
+      allow_origins=["http://localhost:5173"],
+      allow_methods=["*"],
+      allow_headers=["*"],
+)
 
 @app.get("/health")
 def health():
