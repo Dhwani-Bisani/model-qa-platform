@@ -81,6 +81,10 @@ if st.button("Submit"):
         styled_df = df.style.map(color_status, subset=["Status"])
         st.dataframe(styled_df, hide_index = True)
 
+        #csv export
+        csv = df.to_csv(index=False)
+        st.download_button("Download Results", csv, "results.csv", "text/csv")
+
         os.unlink(spreadsheet_path)
         os.unlink(rhino_path)
         os.unlink(ifc_path)
